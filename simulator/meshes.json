@@ -1,0 +1,201 @@
+{
+    "factions": [
+        {
+            "faction": "Bugs",
+            "enemies": [
+                {
+                    "enemy": "bile_titan",
+                    "parts": [
+                        {
+                            "enemy_stats_db_part": "titan_head",
+                            "meshes": [
+                                "BiTi_Head"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "titan_buttSac",
+                            "meshes": [
+                                "BiTi_Thorax"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "titan_bellySac",
+                            "meshes": [
+                                "BiTi_Abdomen",
+                                "BiTi_Left_Abdomen",
+                                "BiTi_Right_Abdomen"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "titan_arm",
+                            "meshes": [
+                                "BiTi_Left_Pincer",
+                                "BiTi_Right_Pincer"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "titan_legLower",
+                            "meshes": [
+                                "BiTi_Back_Left_Leg_Mid",
+                                "BiTi_Back_Left_Leg_End",
+                                "BiTi_Back_Right_Leg_Mid",
+                                "BiTi_Back_Right_Leg_End",
+                                "BiTi_Front_Left_Leg_Mid",
+                                "BiTi_Front_Left_Leg_End",
+                                "BiTi_Front_Right_Leg_Mid",
+                                "BiTi_Front_Right_Leg_End"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "titan_legUpper",
+                            "meshes": [
+                                "BiTi_Back_Left_Leg_Start",
+                                "BiTi_Back_Right_Leg_Start",
+                                "BiTi_Front_Left_Leg_Start",
+                                "BiTi_Front_Right_Leg_Start"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "enemy": "charger",
+                    "parts": [
+                        {
+                            "enemy_stats_db_part": "charger_head",
+                            "meshes": [
+                                "Ch_Head"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "charger_torso",
+                            "meshes": [
+                                "Ch_Left_Abdomen",
+                                "Ch_Right_Abdomen"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "charger_arms",
+                            "meshes": [
+                                "Ch_Left_Pincer",
+                                "Ch_Right_Pincer"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "charger_belly",
+                            "meshes": [
+                                "Ch_Thorax"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "charger_underbelly",
+                            "meshes": [
+                                "Ch_Abdomen"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "charger_legsFront",
+                            "meshes": [
+                                "Ch_Front_Left_Leg",
+                                "Ch_Front_Right_Leg"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "charger_legsRear",
+                            "meshes": [
+                                "Ch_Back_Left_Leg",
+                                "Ch_Back_Right_Leg"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "enemy": "bile_spewer",
+                    "parts": [
+                        {
+                            "enemy_stats_db_part": "bile_main",
+                            "meshes": [
+                                "BiSpT2_Abdomen"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "bile_head",
+                            "meshes": [
+                                "BiSpT2_Head"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "bile_belly",
+                            "meshes": [
+                                "BiSpT2_Thorax"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "bile_frontLegs",
+                            "meshes": [
+                                "BiSpT2_Front_Left_Leg",
+                                "BiSpT2_Front_Left_Leg_Joint",
+                                "BiSpT2_Front_Right_Leg",
+                                "BiSpT2_Front_Right_Leg_Joint",
+                                "BiSpT2_Front_Left_Pincer",
+                                "BiSpT2_Front_Left_Pincer_Joint",
+                                "BiSpT2_Front_Right_Pincer",
+                                "BiSpT2_Front_Right_Pincer_Joint"
+                            ]
+                        },
+                        {
+                            "enemy_stats_db_part": "bile_backLegs",
+                            "meshes": [
+                                "BiSpT2_Back_Left_Leg",
+                                "BiSpT2_Back_Left_Leg_Joint",
+                                "BiSpT2_Back_Right_Leg",
+                                "BiSpT2_Back_Right_Leg_Joint"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "faction": "Bots",
+            "enemies": [
+                {
+                    "enemy": "reinforced_scout_strider",
+                    "parts": [
+                        {
+                            "enemy_stats_db_part": "scout_mainR",
+                            "meshes": []
+                        },
+                        {
+                            "enemy_stats_db_part": "scout_railR",
+                            "meshes": []
+                        },
+                        {
+                            "enemy_stats_db_part": "scout_rocketR",
+                            "meshes": []
+                        },
+                        {
+                            "enemy_stats_db_part": "scout_cabinR",
+                            "meshes": []
+                        },
+                        {
+                            "enemy_stats_db_part": "scout_pivotR",
+                            "meshes": []
+                        },
+                        {
+                            "enemy_stats_db_part": "scout_gunR",
+                            "meshes": []
+                        },
+                        {
+                            "enemy_stats_db_part": "scout_legsR",
+                            "meshes": []
+                        },
+                        {
+                            "enemy_stats_db_part": "scout_torsoR",
+                            "meshes": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
